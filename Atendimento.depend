@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1755563991 source:/home/eduardo/projetos/c/Atendimento/fila.c
+	<malloc.h>
+	<string.h>
+	"include/fila.h"
+
+1755563999 /home/eduardo/projetos/c/Atendimento/include/fila.h
+	<malloc.h>
+	<stdlib.h>
+
+1755563968 source:/home/eduardo/projetos/c/Atendimento/main.c
+	<malloc.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"include/fila.h"
+
